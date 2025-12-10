@@ -1,0 +1,130 @@
+{
+  "title": "React Roadmap",
+  "description": "Дорожная карта изучения React - от основ до продвинутых концепций",
+  "items": [
+    {
+      "id": "1",
+      "title": "Основы JavaScript и ES6+",
+      "description": "Изучение современного JavaScript: стрелочные функции, деструктуризация, spread оператор, модули",
+      "links": [
+        "https://developer.mozilla.org/en-US/docs/Web/JavaScript",
+        "https://javascript.info/"
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Основы JSX",
+      "description": "Изучение синтаксиса JSX, встраивание выражений, атрибуты, условный рендеринг",
+      "links": [
+        "https://react.dev/learn/writing-markup-with-jsx"
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Компоненты и Props",
+      "description": "Создание функциональных и классовых компонентов, передача данных через props",
+      "links": [
+        "https://react.dev/learn/passing-props-to-a-component",
+        "https://react.dev/learn/your-first-component"
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Состояние компонентов (useState)",
+      "description": "Работа с локальным состоянием компонентов с помощью хука useState",
+      "links": [
+        "https://react.dev/reference/react/useState"
+      ]
+    },
+    {
+      "id": "5",
+      "title": "Жизненный цикл и эффекты (useEffect)",
+      "description": "Изучение хука useEffect для работы с побочными эффектами и жизненным циклом",
+      "links": [
+        "https://react.dev/reference/react/useEffect"
+      ]
+    },
+    {
+      "id": "6",
+      "title": "Обработка событий",
+      "description": "Работа с событиями в React: onClick, onChange, формы, синтетические события",
+      "links": [
+        "https://react.dev/learn/responding-to-events"
+      ]
+    },
+    {
+      "id": "7",
+      "title": "Условный рендеринг",
+      "description": "Условное отображение элементов: тернарный оператор, логические операторы, if-else",
+      "links": [
+        "https://react.dev/learn/conditional-rendering"
+      ]
+    },
+    {
+      "id": "8",
+      "title": "Списки и ключи",
+      "description": "Рендеринг списков с помощью map(), использование ключей для оптимизации",
+      "links": [
+        "https://react.dev/learn/rendering-lists"
+      ]
+    },
+    {
+      "id": "9",
+      "title": "Управление формами",
+      "description": "Контролируемые и неконтролируемые компоненты, валидация форм",
+      "links": [
+        "https://react.dev/reference/react-dom/components/form"
+      ]
+    },
+    {
+      "id": "10",
+      "title": "Контекст (useContext)",
+      "description": "Использование Context API для передачи данных без prop drilling",
+      "links": [
+        "https://react.dev/reference/react/useContext"
+      ]
+    },
+    {
+      "id": "11",
+      "title": "Кастомные хуки",
+      "description": "Создание переиспользуемых кастомных хуков для логики компонентов",
+      "links": [
+        "https://react.dev/learn/reusing-logic-with-custom-hooks"
+      ]
+    },
+    {
+      "id": "12",
+      "title": "Маршрутизация (React Router)",
+      "description": "Настройка маршрутизации в SPA приложениях с помощью React Router",
+      "links": [
+        "https://reactrouter.com/"
+      ]
+    },
+    {
+      "id": "13",
+      "title": "Оптимизация производительности",
+      "description": "useMemo, useCallback, React.memo, виртуализация списков",
+      "links": [
+        "https://react.dev/learn/render-and-commit"
+      ]
+    },
+    {
+      "id": "14",
+      "title": "Тестирование",
+      "description": "Написание тестов для React компонентов с помощью Jest и React Testing Library",
+      "links": [
+        "https://react.dev/learn/testing"
+      ]
+    },
+    {
+      "id": "15",
+      "title": "State Management (Redux/Zustand)",
+      "description": "Изучение библиотек для управления глобальным состоянием приложения",
+      "links": [
+        "https://redux.js.org/",
+        "https://zustand-demo.pmnd.rs/"
+      ]
+    }
+  ]
+}
+

@@ -1,0 +1,42 @@
+.date-input-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.date-input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius);
+  font-size: 14px;
+  font-family: inherit;
+  max-width: 280px;
+  transition: var(--transition);
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+  height: 36px;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.05em;
+}
+
+.date-input::placeholder {
+  color: var(--text-tertiary);
+  font-variant-numeric: normal;
+  letter-spacing: normal;
+}
+
+.date-input:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  background: var(--bg-card);
+}
+
+.date-input:focus-visible {
+  outline: 2px solid var(--border-focus);
+  outline-offset: 2px;
+}
+
+.date-input-hint {
+  display: none;
+}
+
